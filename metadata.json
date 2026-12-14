@@ -1,0 +1,6 @@
+{
+  "name": "New Year 2027 — A Surprise For You",
+  "description": "A romantic, mobile-first New Year 2027 surprise experience in blush pink, dusty rose, champagne gold, and warm ivory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

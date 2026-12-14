@@ -1,0 +1,22 @@
+{
+  "name": "Happy New Year 2027 — For Ramuu",
+  "short_name": "For Ramuu 2027",
+  "description": "A little surprise, made with love. Open your special gift for 2027.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FCF8F6",
+  "theme_color": "#8C4757",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
